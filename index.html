@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        html {
+            scroll-behavior: smooth;
+        }
+        body {
+            margin: 0;
+            background-color: rgb(0, 110, 255);
+            font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+        }
+        header{
+            background-color: aqua;
+            color: brown;
+            position: fixed;
+            padding: 20px;
+            top: 0;
+            left: 0;
+            width: 100%;
+            z-index: 1000;
+        }
+        .header-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            max-width: 2000px;
+            margin: 0 auto;
+            padding: 0 20px;
+            box-sizing: border-box;
+        }
+        nav{
+            margin-top: 10px; 
+        }
+        nav a {
+            color: aliceblue;
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: bold;
+        }
+        nav a:hover {
+            text-decoration: underline;
+            color: rgb(65, 182, 29);
+        }
+        main{
+            flex: 1;
+            padding: 120px 100px 20px;
+            text-align: center;
+        }
+
+        table{
+            margin: 0 auto;
+            border-collapse: collapse;
+            background-color: rgba(139, 184, 89, 0.342);
+        }
+        table, th,td{
+            border: 2px solid #812b5a83;   
+        }
+        th, td {
+            padding: 10px 20px;
+        }
+        footer{
+            background-color: aquamarine;
+            color: rgb(63, 71, 78);
+            padding: 10px;
+            font-size: 14px;
+        }
+        .footer-container {
+             display: flex;
+            justify-content: space-around;
+            flex-wrap: wrap;
+            text-align: left;
+        }
+        .footer-column{
+            margin: 10px;
+        }
+        .footer-column img{
+            margin: 5px;
+            border-radius: 8px;
+        }
+        .hero-image{
+            position: relative;
+            width: 100%;
+            height: 700px;
+            overflow: hidden;
+            margin-top: 25px;
+        }
+        .hero-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            filter: brightness(85%);
+        }
+        .hero-text {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            color: aliceblue;
+            text-shadow: 2px 2px 6px rgba(0,0,0,0.7);
+            text-align: center;
+            font-size: 28px;
+            background: rgba(0,0,0,0.3);
+            padding: 10px 20px;
+            border-radius: 10px;
+        }
+        img {
+            display: block;
+            margin: 0 auto;
+            width: 350px;
+            height: 350px;
+            border-radius: 10px;
+            transition: transform 0.3s;
+        }
+        img:hover{
+            transform: scale(1.05);
+        }
+        .image-row{
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 20px;
+            flex-wrap: wrap;
+            margin-top: 20px;
+        }
+        .image-row img{
+            width: 320px;
+            height: 320px;
+            border-radius: 12px;
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+        .image-row img:hover{
+            transform: scale(1.05);
+            box-shadow: 0 6px 14px rgba(0,0,0,0.3);
+        }
+        section{
+            margin-top: 50px;
+            padding: 20px;
+
+        }
+        ul {
+            text-align: left;
+            max-width: 600px;
+            margin: 0 auto;
+            padding: 20px;
+            border-radius: 10px;
+        }
+    </style>
+</head>
+<body id="top">
+    <header>
+        <div class="header-container">
+        <h1>Жак</h1>
+        <nav>
+            <a href="#top" title="Головна">Головна</a>
+            <a href="index2.html" title="Про сайт">Про сайт</a>
+            <a href="#facts" title="Цікаві факти">Цікаві факти</a>
+            <a href="#contact" title="Контакти">Контакти</a>
+        </nav>    
+        </div>
+        
+    </header>
+    <main>
+
+        <div class="hero-image">
+            <img src="phon.jpg" alt="фон собак">
+            <div class="hero-text">
+                <h1>Вітаю в життя Жака</h1>
+            </div>  
+        </div><br>
+
+        <h2>Характеристика Жака</h2>
+        <table>
+            <tr>
+                <th>Тип</th>
+                <td>Тварина</td>
+            </tr>
+            <tr>
+                <th>Характер</th>
+                <td>Грайливий, веселий</td>
+            </tr>
+            <tr>
+                <th>Колір хутра</th>
+                <td>Коричневий</td>
+            </tr>
+            <tr>
+                <th>Порода</th>
+                <td>Такса</td>
+            </tr>
+        </table>
+        <h2>Фото тварини</h2>
+
+        <div class="image-row"> 
+            <img src="dog.jpg" alt="Собака">
+            <img src="dog1.jpg" alt="Собака">
+            <img src="dog2.jpg" alt="Собака">
+        </div>
+
+        <h2>Про Жака</h2>
+        <p>Його звати Жак, його порода такса, йому 7 років, він любе їсти кістки та м'ясо, він веселий та грайливий.</p>
+
+        <section id="facts">
+            <h2>Цікаві факти про такс</h2>
+            <ul style="box-shadow: 0 4px 8px rgba(0,0,0,0.1); background: white;">
+                <li>Такси були виведені в Німеччині для полювання на борсуків та лисиць, звідси й назва породи ("борсучий собака").</li>
+                <li>Такси були виведені в Німеччині понад 300 років тому для полювання на борсуків</li>
+                <li>Через довгий хребет такси схильні до проблем зі спиною. Щоб уникнути травм, не дозволяйте їм стрибати з висоти та облаштуйте їм спеціальні драбинки.</li>
+            </ul>
+        </section>
+
+    </main>
+    
+    <footer id="contact">
+      <div class="footer-container">
+        <div class="footer-column">
+            <h3>Контакти</h3>
+            <p>Україна,Кам'янець</p>
+            <p>+380 ** *** ** **</p>
+            <p>SponngeBob@gmail.com</p>
+        </div>
+        <div class="footer-column">
+            <h3>Про сайт </h3>
+            <p>Автор: Назар</p>
+        </div>
+      </div>  
+    </footer>
+</body>
+</html>
